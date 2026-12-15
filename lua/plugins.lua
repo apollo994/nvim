@@ -13,7 +13,10 @@ require("lazy").setup({
 
   -- Statusline
   {
-      "nvim-lualine/lualine.nvim"
+      "nvim-lualine/lualine.nvim",
+      config = function()
+          require("config.lualine")
+      end,
   },
 
   -- Syntax highlighting
